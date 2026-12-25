@@ -1,0 +1,4 @@
+55.0 on the five practice cities, with all five beaten.
+I connect population peaks with a minimum spanning tree and add shortcuts that shorten trips and protect exposed sections. I then bend corridors toward residents and grow short feeders from projected junctions until the network reaches its coverage target.
+The biggest saving came from growing feeders from the nearest point on a line and trimming them at the catchment boundary, saving 56.3 km in the Seoul practice run before further tuning.
+I expect trouble in smaller cities whose real railways have unusually complete loops, or cities where population density understates how many residents live near the real lines.
